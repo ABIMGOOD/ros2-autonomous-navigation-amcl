@@ -1,0 +1,31 @@
+# ROS 2 workspace
+build/
+install/
+log/
+
+# ROS 2 generated files
+*.pyc
+__pycache__/
+
+# VS Code
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Gazebo
+*.lock
+
+# Large recordings / videos
+*.mp4
+*.avi
+*.mov
+*.mkv
+
+# Allow the short portfolio demo
+!samples/visual_slam_demo.mp4
+
+# Temporary files
+*.tmp
+*.bak
